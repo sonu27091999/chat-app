@@ -1,0 +1,63 @@
+Github Repo :- https://github.com/burakorkmez/fullstack-chat-app
+
+================================================== Backend ==================================================
+express 🚂 (Express as swift and efficient train for web apps)
+    A fast, unopinionated, minimalist web framework for Node.js; it provides robust routing, HTTP helpers, high performance, and supports numerous template engines, making it ideal for building web and mobile applications.
+
+mongoose 🐍 (Mongoose is for MongoDB, so snake emoji fits)
+    An Object Data Modeling (ODM) library for MongoDB and Node.js; it simplifies interactions with MongoDB by enabling schema definitions, validation, and querying with JavaScript objects instead of raw database queries.
+
+dotenv 🌿 (Dotenv represents environment variables like nature's growth)
+    A package to load environment variables from a .env file into Node.js applications securely; it helps keep sensitive data like API keys and database credentials out of source code and eases configuration management for multiple environments.
+
+jsonwebtoken 🔐 (JWT relates to secure token authentication)
+    A tool for creating and verifying JSON Web Tokens (JWTs) used in securing APIs by enabling token-based authentication and authorization in Node.js applications.
+
+bcryptjs 🔒 (bcrypt for password hashing/security)
+    A JavaScript library to hash passwords securely using bcrypt algorithm with zero dependencies; compatible with Node.js and browsers, it offers synchronous and asynchronous password hashing and verification.
+
+cookie-parser 🍪 (Cookies for parsing HTTP cookies)
+    Middleware to parse HTTP request cookies and populate req.cookies; supports signed cookies and JSON cookies, useful for managing cookies in Express apps.
+
+cloudinary ☁️📸 (Cloudinary for cloud-based media management - cloud and camera)
+    Cloudinary Node.js SDK for media management; it offers effortless upload, transformation, optimization, secure URLs, and delivery of images and videos through a fast CDN.
+
+socket.io ⚡ (Real-time, lightning-fast communication)
+    A library enabling real-time, event-based two-way communication between clients and servers; supports WebSockets and fallbacks for broad compatibility, used for chat apps, notifications, live collaboration, and multiplayer games.
+
+
+================================================== Frontent ==================================================
+@tailwindcss/vite 🎨⚡️ — Tailwind CSS plugin optimized for Vite for fast UI styling.
+
+axios 🌐📡 — Promise-based HTTP client for making network requests.
+
+lucide-react 🖼️✨ — Lightweight and customizable React SVG icons.
+
+react ⚛️ — Core React library for building interactive UI components.
+
+react-dom 🌍 — React package for rendering components in the browser DOM.
+
+react-hot-toast 🔥🍞 — Lightweight toast notification library for React.
+
+react-router-dom 🚦 — Declarative routing for React web applications.
+
+tailwindcss 💨🎨 — Utility-first CSS framework for rapid UI styling.
+
+zustand 🐻🚪 — Minimalistic React state management library with hooks.
+
+
+
+========================================= useAuthStore.js ================================
+=> redirect
+    The return keyword is used with redirect("/login") inside a React Router loader because:
+
+    What redirect() Does
+    redirect() is a special function in React Router that returns a Response-like object instructing the router to navigate to a different URL.
+
+    It does not perform the navigation immediately itself; instead, it returns this object to the router.
+
+    Why Use return?
+    By returning redirect("/login") from the loader, you tell React Router:
+    “Stop what you’re doing and redirect to /login instead of rendering the current route.”
+
+    If you just called redirect("/login") without returning it, the loader would continue execution and eventually render the intended route, which is not what you want.
